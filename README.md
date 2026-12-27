@@ -22,7 +22,7 @@ I work on both sides of intelligent systems: the software that reasons (LLMs, RA
 
 | Project | What it does | Built with |
 |---|---|---|
-| **Waste sorting with Edge AI** | Team project: ResNet18 classifier for 6 waste types, made **18× smaller** (42.7 → 2.4 MB) with no meaningful accuracy loss (macro F1 0.921 → 0.920) through pruning, weight clustering and Huffman coding. 33 variants compared. An INT8 ONNX version runs in the browser in about 100 ms per image, without a server. Next step: Jetson Nano on the robot | PyTorch, ONNX Runtime, TensorRT |
+| **Waste sorting with Edge AI** | ResNet18 classifier for 6 waste types, made **18× smaller** (42.7 → 2.4 MB) with no meaningful accuracy loss (macro F1 0.921 → 0.920) through pruning, weight clustering and Huffman coding. 33 variants compared. An INT8 ONNX version runs in the browser in about 100 ms per image, without a server. Next step: Jetson Nano on the robot | PyTorch, ONNX Runtime, TensorRT |
 | **Master-slave robotic arm** | Reproduces hand movements on a robotic arm through real-time hand tracking and wireless communication | ESP32, MediaPipe, OpenCV, Flutter |
 | **Multi-robot navigation** | Three autonomous robots with LiDAR obstacle avoidance, validated in simulation | ROS 2 Humble, Gazebo, TurtleBot3 |
 | **HIWONDER JetRover** | Configuration and sensor testing on a mobile robot with a 6-DOF arm, plus exploration of SLAM | ROS 2, Jetson Orin Nano, LiDAR, camera |
