@@ -5,6 +5,7 @@
 Fifth-year engineering student in Robotics and Intelligent Systems at ENIAD, based in Rabat, Morocco.
 I work on both sides of intelligent systems: the software that reasons (LLMs, RAG, multi-agent systems) and the machines that see and move (computer vision, ROS 2, embedded systems).
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-View_my_work-6E40C9)](https://portfolio-lxod.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Hajar_Ezaougui-0A66C2)](https://linkedin.com/in/hajar-ezaougui-109a92335)
 [![Email](https://img.shields.io/badge/Email-Contact_me-444444)](mailto:hajarezaougui@gmail.com)
 
