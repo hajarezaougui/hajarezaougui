@@ -1,6 +1,6 @@
 # Hi, I'm Hajar Ezaougui 👋
 
-**AI engineering × Robotics and embedded vision**
+**Robotics and intelligent systems**
 
 Fifth-year engineering student in Robotics and Connected Objects at ENIAD, based in Rabat, Morocco.
 I work on both sides of intelligent systems: the software that reasons (LLMs, RAG, multi-agent systems) and the machines that see and move (computer vision, ROS 2, embedded systems).
